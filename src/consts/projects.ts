@@ -222,6 +222,16 @@ export const projects: Project[] = [
     techStack: ['Ionic', 'TypeScript', 'React'],
     liveUrl: 'https://app.cloz.pro/',
     status: 'completed'
+  },
+  {
+    id: '20',
+    title: 'OutsourceGuard – TPRM Platform',
+    description: 'Third-Party Risk Management (TPRM) workspace for RegTech Innovations™, built using Lovable with Claude AI for rapid product development.',
+    category: 'web',
+    image: '/image/project.png',
+    techStack: ['Lovable', 'Claude AI', 'React'],
+    liveUrl: 'https://bambambhole.lovable.app/auth',
+    status: 'completed'
   }
 ]
 
@@ -246,5 +256,7 @@ export const techStackIcons: Record<string, IconType> = {
   'Google Analytics': SiGoogleanalytics,
   'Play Store': SiGoogleplay,
   'Search Console': SiGooglesearchconsole,
-  'Project Management': FaReact
+  'Project Management': FaReact,
+  'Lovable': FaReact,
+  'Claude AI': FaReact
 }
